@@ -7,6 +7,12 @@ Community platform for Shapez 2: blueprint sharing, search, and 3D shape/bluepri
 **Shape identifier**:
 A textual representation of a shape's layers and parts. Syntactic recognition does not establish that the represented shape is physically stable or obtainable in-game.
 
+**Pin**:
+A colorless shape part, represented in-game as `P-`.
+
+**Crystal**:
+A colored shape part represented by `c` followed by its color. There is no uncolored crystal (`cu`) in-game.
+
 ## Testing Language
 
 **Robot**:
